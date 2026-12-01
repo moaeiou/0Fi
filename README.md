@@ -78,8 +78,8 @@ systemctl restart nginx
 
 ## ⚖️ Terms and license
 
-This project is licensed under the [MoPL](https://867678.xyz/docs/mopl).
-
 Original author: © 2016-17 Lilian Besson [Naereen](https://github.com/Naereen)
 
 Original project license: [here](https://github.com/Naereen/Nginx-Fancyindex-Theme/blob/master/LICENSE)
+
+This project use the same license `MIT` 
